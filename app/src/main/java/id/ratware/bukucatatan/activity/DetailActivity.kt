@@ -3,6 +3,7 @@ package id.ratware.bukucatatan.activity
 import android.os.Bundle
 import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
+import com.google.android.material.button.MaterialButton
 import com.google.android.material.textfield.TextInputEditText
 import id.ratware.bukucatatan.R
 import id.ratware.bukucatatan.data.AppDatabase
@@ -16,8 +17,8 @@ class DetailActivity : AppCompatActivity() {
 
     private lateinit var titleEditText: TextInputEditText
     private lateinit var descriptionEditText: TextInputEditText
-    private lateinit var saveButton: Button
-    private lateinit var backButton: Button
+    private lateinit var saveButton: MaterialButton
+    private lateinit var backButton: MaterialButton
     private lateinit var database: AppDatabase
     private var noteId: Long = 0
 
